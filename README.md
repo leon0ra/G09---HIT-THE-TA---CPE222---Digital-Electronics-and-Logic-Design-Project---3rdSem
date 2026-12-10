@@ -19,7 +19,7 @@ Submitted to Prof. Suthathip Maneewongvatana
 
 **Demo video:** [Watch the demo](https://drive.google.com/file/d/1yh9LeyoujbfAIEzu7Gyfb5i9YYk-UFpf/view?usp=drivesdk)
 
-**Final report:** https://drive.google.com/file/d/1S8Os4AK0G7isbA7eboZjlER3w5bnTKyN/view?usp=sharing
+**Final report:** https://drive.google.com/file/d/1AOcqblHPgJ1yEMtT-M_6VF-yOwdxznGZ/view?usp=sharing
 
 
 <img width="637" height="479" alt="Screenshot 2026-12-09 at 16 48 30" src="https://github.com/user-attachments/assets/55dc4528-03b8-4061-8460-7e28d843e46e" />
@@ -173,7 +173,7 @@ The testbench `tb_game_engine_fsm.v` was run in Vivado to check the game engine 
 | --- | --- |
 | Phung Ngoc Minh Anh Le | Game state FSM, game logic, input debouncing, PS/2 decoder, 7-segment and LED drivers, testbench |
 | Ravin Paul Falcasantos Chavez | Clock divider, VGA sync, rendering, sprite integration |
-| Koshen Lille Del Mundo Escanlar | Sprite and background art, `.mem` file conversion |
+| Koshen Lille Del Mundo Escanlar | Sprite and background art, `.mem` file conversion, presentation slides, demo video edit |
 | Leonora Shrestha | Repository, bug tracking, diagrams, report and demo video |
 
 ## References
