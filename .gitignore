@@ -1,0 +1,15 @@
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.hw/
+*.ip_user_files/
+*.sim/
+*.cache/
+*.runs/
+*.xpr.zip
+.DS_Store
+Thumbs.db
+*~
+*.bak
