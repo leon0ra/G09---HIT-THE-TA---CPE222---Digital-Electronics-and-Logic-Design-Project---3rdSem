@@ -19,7 +19,7 @@ Submitted to Prof. Suthathip Maneewongvatana
 
 **Demo video:** [Watch the demo](https://drive.google.com/file/d/1yh9LeyoujbfAIEzu7Gyfb5i9YYk-UFpf/view?usp=drivesdk)
 
-**Final report:** https://drive.google.com/file/d/1kpa1vDccmgPq99wkODDFdlP-6T1P8UX1/view?usp=sharing
+**Final report:** https://drive.google.com/file/d/1S8Os4AK0G7isbA7eboZjlER3w5bnTKyN/view?usp=sharing
 
 
 <img width="637" height="479" alt="Screenshot 2026-12-09 at 16 48 30" src="https://github.com/user-attachments/assets/55dc4528-03b8-4061-8460-7e28d843e46e" />
